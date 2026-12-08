@@ -1,0 +1,224 @@
+{
+  "config": {
+    "N": 30,
+    "rho": 0.2,
+    "n": 3,
+    "M": "inf",
+    "los": false,
+    "dsat": 10,
+    "maps": 100,
+    "draws": 2,
+    "eps_list": [
+      0.01,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "adaptive_guard": {
+      "beta_max": 900.0,
+      "eps_ref": 0.2,
+      "lam0": 0.5,
+      "lam_max": 0.9
+    }
+  },
+  "naive": {
+    "runs": 100,
+    "mean_T": 69.04,
+    "mean_OPT": 58.04,
+    "avg_ratio": 1.1895244658855963,
+    "mean_per_run_ratio": 1.1895057471264368,
+    "fail_rate": 0.0,
+    "switch_rate": 0.0
+  },
+  "table3": {
+    "greedy_uniform": {
+      "0.01": {
+        "runs": 200,
+        "mean_T": 59.93,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.032563749138525,
+        "mean_per_run_ratio": 1.032551724137931,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.1": {
+        "runs": 200,
+        "mean_T": 75.69,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3041006202618883,
+        "mean_per_run_ratio": 1.3041206896551725,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.2": {
+        "runs": 200,
+        "mean_T": 90.5,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.5592694693314955,
+        "mean_per_run_ratio": 1.5592816091954023,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.3": {
+        "runs": 200,
+        "mean_T": 104.31,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.7972088215024122,
+        "mean_per_run_ratio": 1.7972241379310345,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.4": {
+        "runs": 200,
+        "mean_T": 106.5,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.8349414197105445,
+        "mean_per_run_ratio": 1.8346954022988506,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      }
+    },
+    "greedy_graded": {
+      "0.01": {
+        "runs": 200,
+        "mean_T": 58.95,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.0156788421778085,
+        "mean_per_run_ratio": 1.015683908045977,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.1": {
+        "runs": 200,
+        "mean_T": 67.07,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.1555823569951755,
+        "mean_per_run_ratio": 1.1555229885057472,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.2": {
+        "runs": 200,
+        "mean_T": 74.09,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.2765334252239835,
+        "mean_per_run_ratio": 1.2764425287356322,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.3": {
+        "runs": 200,
+        "mean_T": 79.13,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3633700895933838,
+        "mean_per_run_ratio": 1.3632183908045976,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.4": {
+        "runs": 200,
+        "mean_T": 81.18,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3986905582356997,
+        "mean_per_run_ratio": 1.398574712643678,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      }
+    },
+    "ag_uniform": {
+      "0.01": {
+        "runs": 200,
+        "mean_T": 59.93,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.032563749138525,
+        "mean_per_run_ratio": 1.032551724137931,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.1": {
+        "runs": 200,
+        "mean_T": 75.76,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3053066850447967,
+        "mean_per_run_ratio": 1.3053275862068967,
+        "fail_rate": 0.0,
+        "switch_rate": 0.015
+      },
+      "0.2": {
+        "runs": 200,
+        "mean_T": 107.66,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.8549276361130254,
+        "mean_per_run_ratio": 1.8545632183908043,
+        "fail_rate": 0.0,
+        "switch_rate": 0.255
+      },
+      "0.3": {
+        "runs": 200,
+        "mean_T": 70.69,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.2179531357684354,
+        "mean_per_run_ratio": 1.217948275862069,
+        "fail_rate": 0.0,
+        "switch_rate": 0.01
+      },
+      "0.4": {
+        "runs": 200,
+        "mean_T": 69.2,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.1922811853893867,
+        "mean_per_run_ratio": 1.192264367816092,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      }
+    },
+    "ag_graded": {
+      "0.01": {
+        "runs": 200,
+        "mean_T": 58.95,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.0156788421778085,
+        "mean_per_run_ratio": 1.015683908045977,
+        "fail_rate": 0.0,
+        "switch_rate": 0.0
+      },
+      "0.1": {
+        "runs": 200,
+        "mean_T": 67.06,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.155410062026189,
+        "mean_per_run_ratio": 1.1553505747126436,
+        "fail_rate": 0.0,
+        "switch_rate": 0.005
+      },
+      "0.2": {
+        "runs": 200,
+        "mean_T": 75.86,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3070296347346657,
+        "mean_per_run_ratio": 1.3068793103448275,
+        "fail_rate": 0.0,
+        "switch_rate": 0.115
+      },
+      "0.3": {
+        "runs": 200,
+        "mean_T": 80.12,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.3804272915230875,
+        "mean_per_run_ratio": 1.3804885057471266,
+        "fail_rate": 0.0,
+        "switch_rate": 0.045
+      },
+      "0.4": {
+        "runs": 200,
+        "mean_T": 73.88,
+        "mean_OPT": 58.04,
+        "avg_ratio": 1.2729152308752585,
+        "mean_per_run_ratio": 1.2729080459770115,
+        "fail_rate": 0.0,
+        "switch_rate": 0.01
+      }
+    }
+  }
+}

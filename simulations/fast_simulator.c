@@ -345,7 +345,8 @@ static int run_gridbug1_c(
 /*
  * Run one simulation.
  * algo: 0=naive, 1=greedy, 2=wg, 3=wg_lb, 4=ag
- * pred_mode: 0=iid_random(eps), 1=adversarial_barrier_pingpong
+ * pred_mode: 0=iid_random(eps), 1=adversarial_barrier_pingpong,
+ *            2=distance_graded(eps, d_sat=10)
  * Returns steps; sets *out_arrived (0/1) and *out_switched (0/1).
  */
 int simulate_run_c(
@@ -464,6 +465,22 @@ int simulate_run_c(
             }
         } else if (eps == 0.0) {
             memcpy(pred, grid, (size_t)V);
+        } else if (pred_mode == 2) {
+            /* Distance-graded error: f(d) = eps * min(1, d / d_sat) with d_sat = 10,
+             * where d = max(0, |r - xr| + |c - xc| - n) is L1 distance outside W(x). */
+            const double d_sat = 10.0;
+            for (int rr = 0; rr < N; rr++) {
+                for (int cc = 0; cc < N; cc++) {
+                    int idx = rr * N + cc;
+                    int d = abs(rr - xr) + abs(cc - xc) - n;
+                    if (d <= 0 || (rr == gr && cc == gc)) {
+                        pred[idx] = grid[idx];
+                    } else {
+                        double p = eps * ((double)d < d_sat ? ((double)d / d_sat) : 1.0);
+                        pred[idx] = (rand_uniform(rng) < p) ? (uint8_t)(1 - grid[idx]) : grid[idx];
+                    }
+                }
+            }
         } else {
             for (int i = 0; i < V; i++) {
                 pred[i] = (rand_uniform(rng) < eps) ? (uint8_t)(1 - grid[i]) : grid[i];
